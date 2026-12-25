@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.47.apk.b64",
-  "sha256": "85da28778b75c5bd4584c291dc8fc764634199b3e88ab132d97e89910b43b1d8",
-  "notes": "Tope de velocidad de salida 1700 a 1200: la pareja v0.46 dio lenta 1,31x y golpes 1,30x del ideal efectivo (1,39x con pastilla >80%, impulso mediano 618 px y 128 frames hacia atras por rebote al soltar)."
+  "versionCode": 48,
+  "versionName": "0.48",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.48.apk.b64",
+  "sha256": "16f8e5451f645d0d32015bd858e71a6dce8f320fa09e3ce4fda0d9b6bdcae2bd",
+  "notes": "Inercia de tiempo fijo (modelo de Ivan): tras un golpe rapido, el recorrido post-soltada Z escala con la pastilla pero tarda siempre 700 ms, conducido por Slow Scroll con deceleracion suave y suelta casi a velocidad cero, en vez de dejar Z a la friccion de cada app."
 }
