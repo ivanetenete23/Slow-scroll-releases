@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.38",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.38.apk.b64",
-  "sha256": "e7973b5bd2a50bb2dbc747cf72d82b490a50b20ccaff4f302d08e57a89c8432e",
-  "notes": "Segmento final 220 ms / 300 dp/s: menos impulso tras golpes."
+  "versionCode": 39,
+  "versionName": "0.39",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.39.apk.b64",
+  "sha256": "4bd12290a361d36ad759111d22630ce49cb4f4e0a52bfa709f193bfde85f70e5",
+  "notes": "Cuenta atras al grabar; pastilla 100 a 10 por ciento en 30 s."
 }
