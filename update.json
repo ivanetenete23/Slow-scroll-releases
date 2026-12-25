@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.53",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.53.apk.b64",
-  "sha256": "06763cfa3616432fdcbc9d3f0ea60ec4cb3587cc79bba586efa7ae28cf6eb612",
-  "notes": "La velocidad al soltar clasifica lento/rapido, no el tiempo de contacto (Ivan): un golpe largo pero rapido ya no se trata como lento. Suelta lenta sigue con tramo final corto; golpes con freno de salida 1200."
+  "versionCode": 54,
+  "versionName": "0.54",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.54.apk.b64",
+  "sha256": "09077131d243ac3eb1667eeda4ac91f263a4ec9e2a7f2da8b9458f563b79a197",
+  "notes": "Suelta continua segun velocidad (sin umbral binario que paraba gestos fronterizos) y pareja lenta+golpes se envia sola al completar la segunda grabacion."
 }
