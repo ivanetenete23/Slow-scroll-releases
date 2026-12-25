@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.52",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.52.apk.b64",
-  "sha256": "071914da969af9776b6d52c70ebc0f8c218608ae26b0385dc3491f24c5c6a58b",
-  "notes": "Golpes: tope de velocidad del segmento final 1700 -> 1200 (cap = 120 + 1200*pastilla^3 dp/s), para recortar el exceso a pastilla alta (v0.51: 1,60x por encima del 80%). El scroll lento y la suelta lenta de la v0.51 no cambian."
+  "versionCode": 53,
+  "versionName": "0.53",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.53.apk.b64",
+  "sha256": "06763cfa3616432fdcbc9d3f0ea60ec4cb3587cc79bba586efa7ae28cf6eb612",
+  "notes": "La velocidad al soltar clasifica lento/rapido, no el tiempo de contacto (Ivan): un golpe largo pero rapido ya no se trata como lento. Suelta lenta sigue con tramo final corto; golpes con freno de salida 1200."
 }
