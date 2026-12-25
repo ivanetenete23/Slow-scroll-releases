@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.41",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.41.apk.b64",
-  "sha256": "6cd1d6ae7888ee6cabb57dc51fad24513c1101e3f6c8d4723c3dcf7841651edf",
-  "notes": "Segmento final limitado a 150 dp/s: en la pareja v0.39 los golpes aún se pasaban un 16% por el impulso tras soltar; la lenta ya iba casi ideal y no se toca."
+  "versionCode": 42,
+  "versionName": "0.42",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.42.apk.b64",
+  "sha256": "31fd2c1474ac943117d62a71b2a832aa9d6150a7c4190e9ec7edaa7007d965e1",
+  "notes": "Tope de velocidad del segmento final escalado con la ganancia (70+230*g^1.5 dp/s: 300 al 100%, 177 al 60%, 108 al 30%) en vez del plano de 150: en la v0.40 el rápido se atrancaba hasta bajar la pastilla al ~60% y el exceso de los golpes era peor con ganancia baja (total 1,26x a <=30%)."
 }
