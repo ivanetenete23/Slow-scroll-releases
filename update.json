@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.42",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.42.apk.b64",
-  "sha256": "31fd2c1474ac943117d62a71b2a832aa9d6150a7c4190e9ec7edaa7007d965e1",
-  "notes": "Tope de velocidad del segmento final escalado con la ganancia (70+230*g^1.5 dp/s: 300 al 100%, 177 al 60%, 108 al 30%) en vez del plano de 150: en la v0.40 el rápido se atrancaba hasta bajar la pastilla al ~60% y el exceso de los golpes era peor con ganancia baja (total 1,26x a <=30%)."
+  "versionCode": 43,
+  "versionName": "0.43",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.43.apk.b64",
+  "sha256": "c24e5635fb8c76c895a5226725df97aca499d03438c3cca3ba2a42bd307ed31a",
+  "notes": "Curva de ganancia suavizada (efectiva = pastilla^0.6: 80%->88%, 60%->74%, 35%->53%, 10%->25%): Ivan notaba el scroll demasiado lento ya al 80% en Brave porque la pérdida de distancia se sumaba al freno de salida."
 }
