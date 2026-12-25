@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.50",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.50.apk.b64",
-  "sha256": "b46ba132180dcafb4db9555ea6f77513126555d9113c1650929df7b4799ecdb8",
-  "notes": "Dedo sintetico monotono: ningun segmento, incluido el final al soltar, se mueve en direccion contraria al gesto. Evita el rebote hacia atras y el bloqueo al levantar el dedo que Ivan observo en lento y rapido."
+  "versionCode": 51,
+  "versionName": "0.51",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.51.apk.b64",
+  "sha256": "dfb4cb4c16e205e2db842d460010290c9e4883a664c75bd6a01dcd17b2e51cfd",
+  "notes": "Scroll lento: al soltar despacio el segmento final ya no se estira (16-40 ms en vez de suelo 69-124 ms a pastilla 70-40%), para que el contenido se pare con el dedo y no se quede pillado frenando. El rapido no cambia."
 }
