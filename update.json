@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.44",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.44.apk.b64",
-  "sha256": "9af51cc956fa09cd0b860be5e215f1dba3f429f7440bdb7c36cd2e8c037a0f09",
-  "notes": "Inercia de salida proporcional a la ganancia: suelo del segmento final y tope de velocidad escalan fuerte con la pastilla (95%: ~42 ms y ~2350 dp/s; 60%: ~86 ms y ~680; 10%: ~194 ms y ~123). Ivan diagnosticó que al 95% ya frenaba de más porque el segmento final estirado aniquilaba la inercia del arrastre."
+  "versionCode": 45,
+  "versionName": "0.45",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.45.apk.b64",
+  "sha256": "6306cd7db13fe4c513f5305f796193de263c86ba4868ee85fb9479b2daa12f53",
+  "notes": "Tope de velocidad de salida bajado de 2600 a 1700 en el coeficiente (95%: ~1580 dp/s; 80%: ~990; 60%: ~490; 35%: ~195; 10%: ~122). La pareja v0.44: lenta 1,11x del ideal efectivo, golpes 1,59x con impulso mediano tras soltar de 594 px. Un solo parámetro."
 }
