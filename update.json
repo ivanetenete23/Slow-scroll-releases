@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.30",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.30.apk.b64",
-  "sha256": "d0d2d7d3addbbc2ea1ee417a5e03a289a728733e57838192e8eeec4e852843b1",
-  "notes": "Trazos continuados encadenados, enviar CSV ya, actualizador GitHub."
+  "versionCode": 31,
+  "versionName": "0.31",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.31.apk.b64",
+  "sha256": "b9d5f7b3cb3ea62bd8d00ef5974d685f1d3c9f5a83a3e546766f014c46bab47f",
+  "notes": "Primer segmento desde el punto de toque; pastilla redibujada al aparecer."
 }
