@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.45",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.45.apk.b64",
-  "sha256": "6306cd7db13fe4c513f5305f796193de263c86ba4868ee85fb9479b2daa12f53",
-  "notes": "Tope de velocidad de salida bajado de 2600 a 1700 en el coeficiente (95%: ~1580 dp/s; 80%: ~990; 60%: ~490; 35%: ~195; 10%: ~122). La pareja v0.44: lenta 1,11x del ideal efectivo, golpes 1,59x con impulso mediano tras soltar de 594 px. Un solo parámetro."
+  "versionCode": 46,
+  "versionName": "0.46",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.46.apk.b64",
+  "sha256": "c9c5093b77fee62747c095818dea966d1d517e35554786f3325f2bf4b3d12120",
+  "notes": "Doble toque en la pastilla amarilla reinicia la fatiga al 100%. Incluye el ajuste v0.45: tope de velocidad de salida 2600 a 1700 (la pareja v0.44 dio lenta 1,11x y golpes 1,59x del ideal efectivo)."
 }
