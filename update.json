@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.48",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.48.apk.b64",
-  "sha256": "16f8e5451f645d0d32015bd858e71a6dce8f320fa09e3ce4fda0d9b6bdcae2bd",
-  "notes": "Inercia de tiempo fijo (modelo de Ivan): tras un golpe rapido, el recorrido post-soltada Z escala con la pastilla pero tarda siempre 700 ms, conducido por Slow Scroll con deceleracion suave y suelta casi a velocidad cero, en vez de dejar Z a la friccion de cada app."
+  "versionCode": 49,
+  "versionName": "0.49",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.49.apk.b64",
+  "sha256": "6b92834095fcbda3ada541f54854c11625b2bc9ca627d4f9fc5c949188eee28c",
+  "notes": "Rollback de la inercia de tiempo fijo v0.48: se disparaba tambien en lento (1,96x), golpes 1,85x y cientos de cancelaciones. Vuelta al comportamiento v0.46 (tope 1700) conservando el doble toque en la pastilla."
 }
