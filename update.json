@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.34.apk.b64",
-  "sha256": "ed5bc81ddbea74d88dbb99b8fc89beb7139083ead6de5e8e1f546e0dd0a55f4b",
-  "notes": "Pareja lenta+golpes se envia sola a GitHub privado con token guardado en el telefono."
+  "versionCode": 35,
+  "versionName": "0.35",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.35.apk.b64",
+  "sha256": "e8a7008fc83d348c2e6401c4e66ef16a87a284db5edf03a09e4bc0a8f4c1762d",
+  "notes": "Diagnosticos al repo Slow-scroll-diagnosis."
 }
