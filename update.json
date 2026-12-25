@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.49",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.49.apk.b64",
-  "sha256": "6b92834095fcbda3ada541f54854c11625b2bc9ca627d4f9fc5c949188eee28c",
-  "notes": "Rollback de la inercia de tiempo fijo v0.48: se disparaba tambien en lento (1,96x), golpes 1,85x y cientos de cancelaciones. Vuelta al comportamiento v0.46 (tope 1700) conservando el doble toque en la pastilla."
+  "versionCode": 50,
+  "versionName": "0.50",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.50.apk.b64",
+  "sha256": "b46ba132180dcafb4db9555ea6f77513126555d9113c1650929df7b4799ecdb8",
+  "notes": "Dedo sintetico monotono: ningun segmento, incluido el final al soltar, se mueve en direccion contraria al gesto. Evita el rebote hacia atras y el bloqueo al levantar el dedo que Ivan observo en lento y rapido."
 }
