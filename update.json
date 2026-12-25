@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.33",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.33.apk.b64",
-  "sha256": "459542d4f2d38a549d6d9be4ecf51249034fd374e5c8a15f15032e9a7590baa4",
-  "notes": "Actualizacion automatica al entrar, botones grabar lentos/rapidos, preset iteracion 20 s."
+  "versionCode": 34,
+  "versionName": "0.34",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.34.apk.b64",
+  "sha256": "ed5bc81ddbea74d88dbb99b8fc89beb7139083ead6de5e8e1f546e0dd0a55f4b",
+  "notes": "Pareja lenta+golpes se envia sola a GitHub privado con token guardado en el telefono."
 }
