@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.51",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.51.apk.b64",
-  "sha256": "dfb4cb4c16e205e2db842d460010290c9e4883a664c75bd6a01dcd17b2e51cfd",
-  "notes": "Scroll lento: al soltar despacio el segmento final ya no se estira (16-40 ms en vez de suelo 69-124 ms a pastilla 70-40%), para que el contenido se pare con el dedo y no se quede pillado frenando. El rapido no cambia."
+  "versionCode": 52,
+  "versionName": "0.52",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.52.apk.b64",
+  "sha256": "071914da969af9776b6d52c70ebc0f8c218608ae26b0385dc3491f24c5c6a58b",
+  "notes": "Golpes: tope de velocidad del segmento final 1700 -> 1200 (cap = 120 + 1200*pastilla^3 dp/s), para recortar el exceso a pastilla alta (v0.51: 1,60x por encima del 80%). El scroll lento y la suelta lenta de la v0.51 no cambian."
 }
