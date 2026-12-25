@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.36",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.36.apk.b64",
-  "sha256": "1ac351f87e9272af1af5a9ab9a34e368652fcf1406b7f8b22db7ba18e1a07900",
-  "notes": "Grabaciones reinician fatiga solas, boton enviar pareja, salida mas amortiguada."
+  "versionCode": 37,
+  "versionName": "0.37",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.37.apk.b64",
+  "sha256": "3416f5339904a5417db1ffd3fb8621ab6baff624335031aeb50b72aaa0746a1f",
+  "notes": "Menu de grabacion limpio: lentos, rapidos, enviar pareja siempre visible."
 }
