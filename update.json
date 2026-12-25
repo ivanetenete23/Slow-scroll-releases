@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.40",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.40.apk.b64",
-  "sha256": "38ecfc63cdc4f3a0aa0e98bdbd0b4ee2e9e5bcc80550c36aba2e2892910357c7",
-  "notes": "Segmento final limitado a 200 dp/s para frenar el impulso tras soltar en los golpes."
+  "versionCode": 41,
+  "versionName": "0.41",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.41.apk.b64",
+  "sha256": "6cd1d6ae7888ee6cabb57dc51fad24513c1101e3f6c8d4723c3dcf7841651edf",
+  "notes": "Segmento final limitado a 150 dp/s: en la pareja v0.39 los golpes aún se pasaban un 16% por el impulso tras soltar; la lenta ya iba casi ideal y no se toca."
 }
