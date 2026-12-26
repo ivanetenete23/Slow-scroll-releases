@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.54",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.54.apk.b64",
-  "sha256": "09077131d243ac3eb1667eeda4ac91f263a4ec9e2a7f2da8b9458f563b79a197",
-  "notes": "Suelta continua segun velocidad (sin umbral binario que paraba gestos fronterizos) y pareja lenta+golpes se envia sola al completar la segunda grabacion."
+  "versionCode": 55,
+  "versionName": "0.55",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.55.apk.b64",
+  "sha256": "cd9e4d611738dde491c91243ee1b7cfb295bf808f973493a0280bfa1eb00c9c5",
+  "notes": "La zona libre inferior se reduce de 28 a 6 dp: empezar el scroll abajo ya no salta el peso."
 }
