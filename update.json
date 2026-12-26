@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.89",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.89.apk.b64",
-  "sha256": "b7cd1d2b437d53eed6568919b775886c14509a523f9017a11745842f9431caba",
-  "notes": "Modo rojo: sin fatiga al pasar; cada 20% menos de pastilla, un swipe bloqueado mas."
+  "versionCode": 90,
+  "versionName": "0.90",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.90.apk.b64",
+  "sha256": "fd661d6d25bfbef459aceaaeb7c685d19ad94fcec57427278ff882202085d19f",
+  "notes": "Como la v0.84 aceptablemente buena, sin pastilla roja, con sonda de nombre de pantalla."
 }
