@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.63.apk.b64",
-  "sha256": "0d0c8c31858880d80169570d9747baa9b6749af5eac13c2242c5a472d9479d4b",
-  "notes": "Boton Reddit en pantalla principal: dentro, Lentos/Rapidos en Reddit con el mismo flujo."
+  "versionCode": 64,
+  "versionName": "0.64",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.64.apk.b64",
+  "sha256": "5189793bd3f523de390224b4e58885dbdc813e3b42fbe9b759c69e44881fc27b",
+  "notes": "Reddit: una sola grabacion de scroll natural de lectura, sin lento/rapido; se envia sola."
 }
