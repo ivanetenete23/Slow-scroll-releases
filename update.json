@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "1.01",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.01.apk.b64",
-  "sha256": "b9a1cd92e0f90b960b263d9eb6a9c173bff1b908106a700c2b11ee5b480ef625",
-  "notes": "Modo rojo: mascara baja 50 ms tras el primer aviso de scroll."
+  "versionCode": 102,
+  "versionName": "1.02",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.02.apk.b64",
+  "sha256": "8ec6b40435ab44db7bd41433fc7314f09ad481109c6010f9a77ab09d051d727c",
+  "notes": "Al volver a Reddit se restaura la pantalla recordada: si estabas en una publicacion, pastilla roja y bucle activos."
 }
