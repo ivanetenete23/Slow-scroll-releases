@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "0.91",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.91.apk.b64",
-  "sha256": "b3317e983874ffabe884d88341a20eff515ee6e7b6e2267b3e9d7c8c163c75ca",
-  "notes": "Prueba: la pastilla empieza al 60% y baja desde ahi. Sonda de pantalla sigue activa."
+  "versionCode": 92,
+  "versionName": "0.92",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.92.apk.b64",
+  "sha256": "cdeb0aab47370df85dae9865cff1eff159b9d5920d79082fa919bacf6ea4b3e0",
+  "notes": "Pastilla de 60% a 5%."
 }
