@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "0.99",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.99.apk.b64",
-  "sha256": "663651e84f9d5d90cab62684ba8c6a409ab635f4eaa8492af35ef7dcb4c340af",
-  "notes": "Prueba modo rojo: dos swipes anulados, el tercero pasa nativo, en bucle. Pastilla roja muestra 0/2, 1/2 o PASA."
+  "versionCode": 100,
+  "versionName": "1.00",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.00.apk.b64",
+  "sha256": "05f21256e47ef6500d4c011d511264be45da79aa12d66fa76ab6704f5e0aab86",
+  "notes": "Modo rojo: mascara baja ~300 ms tras el primer aviso de scroll (una transicion de imagen), sin renovarse. Swipe hacia atras nunca bloqueado."
 }
