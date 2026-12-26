@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "0.90",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.90.apk.b64",
-  "sha256": "fd661d6d25bfbef459aceaaeb7c685d19ad94fcec57427278ff882202085d19f",
-  "notes": "Como la v0.84 aceptablemente buena, sin pastilla roja, con sonda de nombre de pantalla."
+  "versionCode": 91,
+  "versionName": "0.91",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.91.apk.b64",
+  "sha256": "b3317e983874ffabe884d88341a20eff515ee6e7b6e2267b3e9d7c8c163c75ca",
+  "notes": "Prueba: la pastilla empieza al 60% y baja desde ahi. Sonda de pantalla sigue activa."
 }
