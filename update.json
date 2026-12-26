@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.62",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.62.apk.b64",
-  "sha256": "59e144e1b8a3d3f01ccc3f78019be4941632b1812a7342571207059e8483bb96",
-  "notes": "Perfil por app: cada app guarda su freno de golpes (defecto 1200). Deslizador en pantalla principal para la app en primer plano."
+  "versionCode": 63,
+  "versionName": "0.63",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.63.apk.b64",
+  "sha256": "0d0c8c31858880d80169570d9747baa9b6749af5eac13c2242c5a472d9479d4b",
+  "notes": "Boton Reddit en pantalla principal: dentro, Lentos/Rapidos en Reddit con el mismo flujo."
 }
