@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "0.93",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.93.apk.b64",
-  "sha256": "51cb5a7cecc23376c634ddfb140144058fd191868e02d24dc3629e250e76987a",
-  "notes": "Corregir direccion con el dedo puesto: reanclaje al cambiar de sentido."
+  "versionCode": 94,
+  "versionName": "0.94",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.94.apk.b64",
+  "sha256": "5590aaec427d1bbca752bb0ec16fdde2d28e09e13bb915c30bd70338e48c152e",
+  "notes": "Visor de Reddit detectado por nombre de pantalla: pastilla roja y regla de swipes bloqueados."
 }
