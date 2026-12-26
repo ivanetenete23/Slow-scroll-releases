@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "0.65",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.65.apk.b64",
-  "sha256": "06aee650cda27eafb6b1f2b950859479aa1df420bc04f1824641fd7250a7fce3",
-  "notes": "Doble toque en pastilla durante grabacion: reinicia contador y envia los datos grabados."
+  "versionCode": 66,
+  "versionName": "0.66",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.66.apk.b64",
+  "sha256": "d886778334111a9d68763b22fde4068b23bdf197fdd96c936858e1f5c926fde9",
+  "notes": "Reddit: rampa de fatiga 2,5x mas larga por perfil de app."
 }
