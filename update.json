@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.97",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.97.apk.b64",
-  "sha256": "0682735c3e3b783df9134f24d885caaae469815fa52c381505d6b861b8c11b8c",
-  "notes": "Visor: bloqueo casi total en swipes bloqueados y conteo mas sensible."
+  "versionCode": 98,
+  "versionName": "0.98",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.98.apk.b64",
+  "sha256": "9929fba7b451d3d27f29feb494ac43ac399582946f65207c1926784dc5faa665",
+  "notes": "Modo rojo desde cero: dentro de publicaciones la app no hace nada, scroll nativo, pastilla roja solo como señal de deteccion y fatiga congelada."
 }
