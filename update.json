@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "0.88",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.88.apk.b64",
-  "sha256": "81bf9980e11b97666cad9386d81fbb6430707e7d03ed9ce192817894da0633a6",
-  "notes": "Modo rojo sin ponderacion: swipe completo para cambiar de foto."
+  "versionCode": 89,
+  "versionName": "0.89",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.89.apk.b64",
+  "sha256": "b7cd1d2b437d53eed6568919b775886c14509a523f9017a11745842f9431caba",
+  "notes": "Modo rojo: sin fatiga al pasar; cada 20% menos de pastilla, un swipe bloqueado mas."
 }
