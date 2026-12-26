@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "0.68",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.68.apk.b64",
-  "sha256": "28460e014abeee4990cda133f04b20bf53f7fc767a851bacc9a7b099204b8e59",
-  "notes": "Laboratorio guarda y envia los datos de cada scroll a cada % de pastilla para recrearlo despues."
+  "versionCode": 69,
+  "versionName": "0.69",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.69.apk.b64",
+  "sha256": "7f9dc40353325b8360216d41bad8af99d8888016f9ff261f95e509ce7e8aab34",
+  "notes": "Laboratorio: intervalos de 10% en 10%, 5 grabaciones por nivel y promedio guardado."
 }
