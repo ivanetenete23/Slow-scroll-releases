@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "0.92",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.92.apk.b64",
-  "sha256": "cdeb0aab47370df85dae9865cff1eff159b9d5920d79082fa919bacf6ea4b3e0",
-  "notes": "Pastilla de 60% a 5%."
+  "versionCode": 93,
+  "versionName": "0.93",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.93.apk.b64",
+  "sha256": "51cb5a7cecc23376c634ddfb140144058fd191868e02d24dc3629e250e76987a",
+  "notes": "Corregir direccion con el dedo puesto: reanclaje al cambiar de sentido."
 }
