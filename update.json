@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "0.74",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.74.apk.b64",
-  "sha256": "9f41280c92217d7a6f5db86e3a655ea2ff4769da933b6c0b8865459158b5d659",
-  "notes": "Empujoncito casi imperceptible: max 14px, 3% del gesto, escala con pastilla al cuadrado."
+  "versionCode": 75,
+  "versionName": "0.75",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.75.apk.b64",
+  "sha256": "9fc207a167ecd2c91f2af617f381db796ea15aed2d42908c9e75959ea00454af",
+  "notes": "La pastilla puede bajar hasta el 1%."
 }
