@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "0.71",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.71.apk.b64",
-  "sha256": "3cda10f57e9416bdd7fe2ab42ab23cb05ddf32cd3c04b5ae5463b8b5c9f3c828",
-  "notes": "Vuelta a La del plan original (v0.66), sin laboratorio."
+  "versionCode": 72,
+  "versionName": "0.72",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.72.apk.b64",
+  "sha256": "1f51e2ffffb4c0393b4e5a21703ef9de5d7bbb707518c6f90ac0d6dc6ff070ca",
+  "notes": "Empujoncito final imperceptible al soltar y curva de fatiga mas suave hasta el 45%."
 }
