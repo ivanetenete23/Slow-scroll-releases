@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.85",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.85.apk.b64",
-  "sha256": "07a66dac7675bf43c444447c1cf4308c0d8768f503ff22352dee9158feb83dfb",
-  "notes": "Deteccion de visor/reels por gestos similares: pastilla roja de prueba."
+  "versionCode": 86,
+  "versionName": "0.86",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.86.apk.b64",
+  "sha256": "9a667d65d2ecab4a0c3fd4cab9f5273c84828b8922543bedd8176b798f80572d",
+  "notes": "Deteccion roja con tu dedo real y umbral mas bajo."
 }
