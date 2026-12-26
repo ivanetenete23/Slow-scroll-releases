@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "0.79",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.79.apk.b64",
-  "sha256": "43395cca2c311287fa7c6cf6bbf7178466a9548668d17f994f0b34a909dea61a",
-  "notes": "Empujoncito separado como antes pero mas pequeno, sobre todo con pastilla alta y media."
+  "versionCode": 80,
+  "versionName": "0.80",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.80.apk.b64",
+  "sha256": "8a0bdc1b283b71db6edccdbfab585f84a0d103e8614840fe475e1542c5f5bc43",
+  "notes": "Empujoncito con duracion larga (600 ms): presente pero sin energia de flick."
 }
