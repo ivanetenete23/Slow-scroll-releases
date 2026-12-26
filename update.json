@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "0.59",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.59.apk.b64",
-  "sha256": "203178db94f179ec906ac3e2c9b8da8708336730b67034fe71a888bbb810e412",
-  "notes": "Tope de velocidad del segmento final 900 -> 700: golpes en pastilla alta aun se pasaban 1,50x en la pareja v0.56."
+  "versionCode": 60,
+  "versionName": "0.60",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.60.apk.b64",
+  "sha256": "db1b1f122d12e0320b680968a9458063908cc90dfc496647f8c5e5c625addb86",
+  "notes": "Grabar en Brave trae al frente el Brave ya abierto (su pestana de X), sin abrir example.com."
 }
