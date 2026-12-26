@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "0.60",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.60.apk.b64",
-  "sha256": "db1b1f122d12e0320b680968a9458063908cc90dfc496647f8c5e5c625addb86",
-  "notes": "Grabar en Brave trae al frente el Brave ya abierto (su pestana de X), sin abrir example.com."
+  "versionCode": 61,
+  "versionName": "0.61",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.61.apk.b64",
+  "sha256": "5c8f5c23b9bd7f89e40c2c13c595cdb9d1c9985065131269ffb2b6ddae04b6f4",
+  "notes": "Freno de golpes de vuelta a 1200 (700 se quedaba pillado en Brave). Lento sin cambios."
 }
