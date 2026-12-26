@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "1.03",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.03.apk.b64",
-  "sha256": "71fdcc44bc87bb9dcd07e0d2febda4930753103d43412425401614d51f6d1be8",
-  "notes": "Modo rojo: mascara baja al instante al primer aviso de scroll o cambio de contenido tras pasar una imagen."
+  "versionCode": 104,
+  "versionName": "1.04",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.04.apk.b64",
+  "sha256": "5b69522d5d552c6b083e90a1864dfd40292984ced82bad86b1495c9dba41fa22",
+  "notes": "Visor: bloqueos por banda de fatiga (100-91 normal, 90-81 dos anulados, 80-71 tres, +1 cada 10%). Fatiga acumula dentro. Pastilla roja: % arriba, anulados+1 abajo."
 }
