@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "0.66",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.66.apk.b64",
-  "sha256": "d886778334111a9d68763b22fde4068b23bdf197fdd96c936858e1f5c926fde9",
-  "notes": "Reddit: rampa de fatiga 2,5x mas larga por perfil de app."
+  "versionCode": 67,
+  "versionName": "0.67",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.67.apk.b64",
+  "sha256": "93edbeee96cd734c6bf5c1bd7c0c6facf5b5c016d193f4d73f29ac82f33958ad",
+  "notes": "Laboratorio: graba tu scroll, dibuja tu linea y una bolita la repite segun la pastilla moviendo el feed."
 }
