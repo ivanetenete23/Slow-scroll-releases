@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "0.94",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.94.apk.b64",
-  "sha256": "5590aaec427d1bbca752bb0ec16fdde2d28e09e13bb915c30bd70338e48c152e",
-  "notes": "Visor de Reddit detectado por nombre de pantalla: pastilla roja y regla de swipes bloqueados."
+  "versionCode": 95,
+  "versionName": "0.95",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.95.apk.b64",
+  "sha256": "d94d293504dd560cd1fbda3eec149e6cabd7c4669be5b13d9c3d63955b0ec5d7",
+  "notes": "Pastilla desde 100% hasta 5%; visor rojo detectado por pantalla."
 }
