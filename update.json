@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "0.81",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.81.apk.b64",
-  "sha256": "63120a9ce0af8b68b54844bc3299349ee53558df669defa7bb1753c8d21ac4fa",
-  "notes": "Tope al avance tras soltar: maximo 120 px de recuperacion."
+  "versionCode": 82,
+  "versionName": "0.82",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.82.apk.b64",
+  "sha256": "183b72e99255a27305fdd9e1538c2aff16e023ed7d623f95bfadfdd551a3e096",
+  "notes": "Empujon al minimo (2 px) y recuperacion tras soltar maximo 40 px."
 }
