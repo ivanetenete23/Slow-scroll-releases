@@ -1,7 +1,7 @@
 {
-  "versionCode": 61,
-  "versionName": "0.61",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.61.apk.b64",
-  "sha256": "5c8f5c23b9bd7f89e40c2c13c595cdb9d1c9985065131269ffb2b6ddae04b6f4",
-  "notes": "Freno de golpes de vuelta a 1200 (700 se quedaba pillado en Brave). Lento sin cambios."
+  "versionCode": 62,
+  "versionName": "0.62",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.62.apk.b64",
+  "sha256": "59e144e1b8a3d3f01ccc3f78019be4941632b1812a7342571207059e8483bb96",
+  "notes": "Perfil por app: cada app guarda su freno de golpes (defecto 1200). Deslizador en pantalla principal para la app en primer plano."
 }
