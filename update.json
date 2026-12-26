@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "0.57",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.57.apk.b64",
-  "sha256": "aa923114e38d2fa5a1d32f7873a5dc19a37f12fbf642f5c6124b394ffb074a06",
-  "notes": "Botones Lentos/Rapidos en Brave: graba la pareja en Brave real y se envia sola."
+  "versionCode": 58,
+  "versionName": "0.58",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.58.apk.b64",
+  "sha256": "4a964fc2021070076f1b2b3c1d918714d3d5a41d705053d46d1a35e25730180c",
+  "notes": "Doble toque en pastilla durante lenta pasa a golpes; al acabar se envia sola y notifica. Apertura de Brave reforzada."
 }
