@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "0.80",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.80.apk.b64",
-  "sha256": "8a0bdc1b283b71db6edccdbfab585f84a0d103e8614840fe475e1542c5f5bc43",
-  "notes": "Empujoncito con duracion larga (600 ms): presente pero sin energia de flick."
+  "versionCode": 81,
+  "versionName": "0.81",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.81.apk.b64",
+  "sha256": "63120a9ce0af8b68b54844bc3299349ee53558df669defa7bb1753c8d21ac4fa",
+  "notes": "Tope al avance tras soltar: maximo 120 px de recuperacion."
 }
