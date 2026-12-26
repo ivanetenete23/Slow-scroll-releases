@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "0.84",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.84.apk.b64",
-  "sha256": "79435e57834fb8e9920521547ea8fa9924180ae7449a5476ab928c535da6e38e",
-  "notes": "Empujon fijo minusculo de 1 px siempre, independiente de velocidad, distancia y pastilla."
+  "versionCode": 85,
+  "versionName": "0.85",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.85.apk.b64",
+  "sha256": "07a66dac7675bf43c444447c1cf4308c0d8768f503ff22352dee9158feb83dfb",
+  "notes": "Deteccion de visor/reels por gestos similares: pastilla roja de prueba."
 }
