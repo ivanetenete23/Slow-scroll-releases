@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.95",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.95.apk.b64",
-  "sha256": "d94d293504dd560cd1fbda3eec149e6cabd7c4669be5b13d9c3d63955b0ec5d7",
-  "notes": "Pastilla desde 100% hasta 5%; visor rojo detectado por pantalla."
+  "versionCode": 96,
+  "versionName": "0.96",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.96.apk.b64",
+  "sha256": "b921a50d17c4bae20b93d0da1344006e77a15415a7bad3fb332724b8758e0970",
+  "notes": "Visor: cuenta swipes completos; al 80% dos bloqueados y el tercero pasa, en bucle."
 }
