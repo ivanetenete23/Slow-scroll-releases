@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "0.75",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.75.apk.b64",
-  "sha256": "9fc207a167ecd2c91f2af617f381db796ea15aed2d42908c9e75959ea00454af",
-  "notes": "La pastilla puede bajar hasta el 1%."
+  "versionCode": 76,
+  "versionName": "0.76",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.76.apk.b64",
+  "sha256": "e9ed1caaf29d585781601bb513848518facb190b57688f110a1edbdfd7104919",
+  "notes": "Como la v0.74 perfecta, con la pastilla bajando hasta el 5%."
 }
