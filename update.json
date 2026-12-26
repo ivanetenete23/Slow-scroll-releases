@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "0.69",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.69.apk.b64",
-  "sha256": "7f9dc40353325b8360216d41bad8af99d8888016f9ff261f95e509ce7e8aab34",
-  "notes": "Laboratorio: intervalos de 10% en 10%, 5 grabaciones por nivel y promedio guardado."
+  "versionCode": 70,
+  "versionName": "0.70",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.70.apk.b64",
+  "sha256": "f7a2015ea63f1d2aaf3f802e8092f5c5d0cb97e439f07169318dd62a631ba935",
+  "notes": "Laboratorio: la bolita guia y tu dedo la sigue moviendo el feed de verdad; feed de mentira reparado."
 }
