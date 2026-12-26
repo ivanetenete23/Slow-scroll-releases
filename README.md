@@ -8,5 +8,5 @@ makes infinite scroll progressively harder instead of blocking apps.
   connector only writes UTF-8 files). The updater decodes it and verifies
   the SHA-256 from the manifest before opening the Android installer.
 
-Latest: v1.01 Install manually once; later versions arrive through the
+Latest: v1.02 Install manually once; later versions arrive through the
 in-app updater (open Slow Scroll, tap Install).
