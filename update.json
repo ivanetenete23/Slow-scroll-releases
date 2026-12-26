@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "0.72",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.72.apk.b64",
-  "sha256": "1f51e2ffffb4c0393b4e5a21703ef9de5d7bbb707518c6f90ac0d6dc6ff070ca",
-  "notes": "Empujoncito final imperceptible al soltar y curva de fatiga mas suave hasta el 45%."
+  "versionCode": 73,
+  "versionName": "0.73",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.73.apk.b64",
+  "sha256": "78a3a7f6398f21181ea3936361d31144e1a3246c324f37be908148793480ee08",
+  "notes": "Empujoncito proporcional al gesto y a la pastilla: scrolls pequenos y pastilla baja, empuje minimo."
 }
