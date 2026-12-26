@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "0.86",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.86.apk.b64",
-  "sha256": "9a667d65d2ecab4a0c3fd4cab9f5273c84828b8922543bedd8176b798f80572d",
-  "notes": "Deteccion roja con tu dedo real y umbral mas bajo."
+  "versionCode": 87,
+  "versionName": "0.87",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.87.apk.b64",
+  "sha256": "82c1791c036a879e2a849ea80862361fc33c897a9b3aa1f5765a7b848e3bc1e2",
+  "notes": "En modo rojo el swipe llega al umbral de cambio de foto; deteccion a los 2 swipes."
 }
