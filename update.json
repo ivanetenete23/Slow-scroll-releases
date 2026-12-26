@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "0.56",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.56.apk.b64",
-  "sha256": "7be9044303873d156db87edcefa9d30e6a3c880420f11d7ed9a99e7a8add2222",
-  "notes": "Tope de velocidad del segmento final más estricto (coeficiente 1200 a 900): los golpes con pastilla alta se pasaban 1,70x del ideal en la pareja de la v0.55."
+  "versionCode": 57,
+  "versionName": "0.57",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.57.apk.b64",
+  "sha256": "aa923114e38d2fa5a1d32f7873a5dc19a37f12fbf642f5c6124b394ffb074a06",
+  "notes": "Botones Lentos/Rapidos en Brave: graba la pareja en Brave real y se envia sola."
 }
