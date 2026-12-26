@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "0.78",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.78.apk.b64",
-  "sha256": "b25dda3e7fae7a0089f3f452354cda9ebed1bfa3509164323a1ec5e968d66946",
-  "notes": "Empujoncito integrado en el segmento final del mismo gesto: ni bloqueo, ni rebote, ni lanzamiento."
+  "versionCode": 79,
+  "versionName": "0.79",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.79.apk.b64",
+  "sha256": "43395cca2c311287fa7c6cf6bbf7178466a9548668d17f994f0b34a909dea61a",
+  "notes": "Empujoncito separado como antes pero mas pequeno, sobre todo con pastilla alta y media."
 }
