@@ -1,7 +1,7 @@
 {
-  "versionCode": 70,
-  "versionName": "0.70",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.70.apk.b64",
-  "sha256": "f7a2015ea63f1d2aaf3f802e8092f5c5d0cb97e439f07169318dd62a631ba935",
-  "notes": "Laboratorio: la bolita guia y tu dedo la sigue moviendo el feed de verdad; feed de mentira reparado."
+  "versionCode": 71,
+  "versionName": "0.71",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.71.apk.b64",
+  "sha256": "3cda10f57e9416bdd7fe2ab42ab23cb05ddf32cd3c04b5ae5463b8b5c9f3c828",
+  "notes": "Vuelta a La del plan original (v0.66), sin laboratorio."
 }
