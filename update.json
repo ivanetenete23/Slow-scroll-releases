@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "0.64",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.64.apk.b64",
-  "sha256": "5189793bd3f523de390224b4e58885dbdc813e3b42fbe9b759c69e44881fc27b",
-  "notes": "Reddit: una sola grabacion de scroll natural de lectura, sin lento/rapido; se envia sola."
+  "versionCode": 65,
+  "versionName": "0.65",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.65.apk.b64",
+  "sha256": "06aee650cda27eafb6b1f2b950859479aa1df420bc04f1824641fd7250a7fce3",
+  "notes": "Doble toque en pastilla durante grabacion: reinicia contador y envia los datos grabados."
 }
