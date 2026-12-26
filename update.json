@@ -1,7 +1,7 @@
 {
-  "versionCode": 67,
-  "versionName": "0.67",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.67.apk.b64",
-  "sha256": "93edbeee96cd734c6bf5c1bd7c0c6facf5b5c016d193f4d73f29ac82f33958ad",
-  "notes": "Laboratorio: graba tu scroll, dibuja tu linea y una bolita la repite segun la pastilla moviendo el feed."
+  "versionCode": 68,
+  "versionName": "0.68",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.68.apk.b64",
+  "sha256": "28460e014abeee4990cda133f04b20bf53f7fc767a851bacc9a7b099204b8e59",
+  "notes": "Laboratorio guarda y envia los datos de cada scroll a cada % de pastilla para recrearlo despues."
 }
