@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "0.55",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.55.apk.b64",
-  "sha256": "cd9e4d611738dde491c91243ee1b7cfb295bf808f973493a0280bfa1eb00c9c5",
-  "notes": "La zona libre inferior se reduce de 28 a 6 dp: empezar el scroll abajo ya no salta el peso."
+  "versionCode": 56,
+  "versionName": "0.56",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v0.56.apk.b64",
+  "sha256": "7be9044303873d156db87edcefa9d30e6a3c880420f11d7ed9a99e7a8add2222",
+  "notes": "Tope de velocidad del segmento final más estricto (coeficiente 1200 a 900): los golpes con pastilla alta se pasaban 1,70x del ideal en la pareja de la v0.55."
 }
