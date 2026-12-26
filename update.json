@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "1.00",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.00.apk.b64",
-  "sha256": "05f21256e47ef6500d4c011d511264be45da79aa12d66fa76ab6704f5e0aab86",
-  "notes": "Modo rojo: mascara baja ~300 ms tras el primer aviso de scroll (una transicion de imagen), sin renovarse. Swipe hacia atras nunca bloqueado."
+  "versionCode": 101,
+  "versionName": "1.01",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.01.apk.b64",
+  "sha256": "b9a1cd92e0f90b960b263d9eb6a9c173bff1b908106a700c2b11ee5b480ef625",
+  "notes": "Modo rojo: mascara baja 50 ms tras el primer aviso de scroll."
 }
