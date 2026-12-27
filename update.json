@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.19",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.19.apk.b64",
-  "sha256": "8f006608ed297939a8ab68bc5b368d28ba1ee48015b033adb67f4243d3216777",
-  "notes": "Segunda mascara fina sobre la barra de conversacion para detectar apertura; pastilla amarilla entera en comentarios."
+  "versionCode": 120,
+  "versionName": "1.20",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.20.apk.b64",
+  "sha256": "726d2146a0533a1101eae168cb1c20d4efa66fd326ea3c0258a022ab27004740",
+  "notes": "Sonda de ventanas en el visor para detectar el panel de comentarios al plegar/desplegar. Fuera el COM."
 }
