@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
-  "versionName": "1.18",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.18.apk.b64",
-  "sha256": "6218318334a7cf09fc89427c15beec8ea1fb3b3594d975bc5b259166090e4798",
-  "notes": "Comentarios detectados por barra inferior o icono; pastilla roja/amarilla COM; zona del panel con scroll pesado amarillo."
+  "versionCode": 119,
+  "versionName": "1.19",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.19.apk.b64",
+  "sha256": "8f006608ed297939a8ab68bc5b368d28ba1ee48015b033adb67f4243d3216777",
+  "notes": "Segunda mascara fina sobre la barra de conversacion para detectar apertura; pastilla amarilla entera en comentarios."
 }
