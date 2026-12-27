@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "1.27",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.27.apk.b64",
-  "sha256": "9a244388c6c76e6cbf929e007454a6bd507f21f532ee9408c01cef0ec84ab2d7",
-  "notes": "Pulsacion larga mas rapida: disparo 250ms y reproduccion 350ms."
+  "versionCode": 128,
+  "versionName": "1.28",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.28.apk.b64",
+  "sha256": "7fcbb57022fafa61dd64a01244e9df8ffe0d753c85b4d1f96f75bed992c33496",
+  "notes": "Boton retroceso con comentarios desplegados: colapsa y pastilla roja."
 }
