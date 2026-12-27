@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "1.13",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.13.apk.b64",
-  "sha256": "04156b23382d7357807d38bb040481de35e7395d922c9460bffe82968551732b",
-  "notes": "Gestos horizontales espejados 1:1 en tiempo real: barra de video y carrusel de fotos siguen al dedo sin peso."
+  "versionCode": 114,
+  "versionName": "1.14",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.14.apk.b64",
+  "sha256": "afa6d6300b1049924b4b1e2ea19e12718a5b2d50137946057259322b548e0927",
+  "notes": "Sin espejo horizontal (iba peor). En el visor la franja inferior queda libre para que la barra del video funcione nativa."
 }
