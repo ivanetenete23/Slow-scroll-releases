@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.04",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.04.apk.b64",
-  "sha256": "5b69522d5d552c6b083e90a1864dfd40292984ced82bad86b1495c9dba41fa22",
-  "notes": "Visor: bloqueos por banda de fatiga (100-91 normal, 90-81 dos anulados, 80-71 tres, +1 cada 10%). Fatiga acumula dentro. Pastilla roja: % arriba, anulados+1 abajo."
+  "versionCode": 105,
+  "versionName": "1.05",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.05.apk.b64",
+  "sha256": "6fbc6278c36b03802c70411ee338e4a6f02c068c590bc3049253f2aaac018c69",
+  "notes": "Avisos de accesibilidad sin agrupar (notificationTimeout 0): la mascara baja al instante tras pasar una imagen."
 }
