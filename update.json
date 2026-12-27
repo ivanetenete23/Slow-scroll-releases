@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "1.11",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.11.apk.b64",
-  "sha256": "b37528c3bb66ac224431fdbbcacde232b050a27048b4a3064316f0681d3e9670",
-  "notes": "Sonda: el swipe que pasa lo graba la mascara y lo reproduce al soltar; zona muerta 250 ms despues."
+  "versionCode": 112,
+  "versionName": "1.12",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.12.apk.b64",
+  "sha256": "e9f88eaaea178a3ca3b28e1e411109de947302f02e29b4fcb9333a8c53cd25a1",
+  "notes": "Vuelta a v1.10 mascara levantada: la sonda de reproducir el swipe bueno no pasaba de forma fiable."
 }
