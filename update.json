@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.08",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.08.apk.b64",
-  "sha256": "cae14229126942a9ebc18bd533c8bf0f05146bca7fa72122c0dffd5c7444fc07",
-  "notes": "Visor: sincronizacion forzada de la mascara cada tick; corrige mascara levantada con la pastilla en 5+1."
+  "versionCode": 109,
+  "versionName": "1.09",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.09.apk.b64",
+  "sha256": "d225c1d7d4f1b3d7fb488588554a25fa2ca69d09a1c10cf1af01be3145d06046",
+  "notes": "Visor: la ventana PASA caduca a los 450 ms si no se usa; un swipe bloqueado mas la reabre."
 }
