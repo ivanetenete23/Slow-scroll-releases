@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.16",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.16.apk.b64",
-  "sha256": "17e31833598a82c38d29b9709a1027c0234841826e84eb877a4c67cd7a0b8439",
-  "notes": "Comentarios: al abrirlos con su boton, la zona del panel usa scroll pesado tipo feed. Franja inferior libre se mantiene."
+  "versionCode": 117,
+  "versionName": "1.17",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.17.apk.b64",
+  "sha256": "14b2549eece52c3b30fa5d1999241f5615226f22f0adafffa8f278558db4d25b",
+  "notes": "Comentarios: scroll pesado con suelo 35% y dedo sintetico en la x real, no en el carril izquierdo."
 }
