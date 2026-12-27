@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "1.09",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.09.apk.b64",
-  "sha256": "d225c1d7d4f1b3d7fb488588554a25fa2ca69d09a1c10cf1af01be3145d06046",
-  "notes": "Visor: la ventana PASA caduca a los 450 ms si no se usa; un swipe bloqueado mas la reabre."
+  "versionCode": 110,
+  "versionName": "1.10",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.10.apk.b64",
+  "sha256": "469e8fa3b037a16048fac9c7e4a2787496cfd80aa6665bb3ee633df894c62393",
+  "notes": "Sonda tactil: PASA eterno, mascara baja al levantar el dedo del swipe bueno + 250 ms de zona muerta."
 }
