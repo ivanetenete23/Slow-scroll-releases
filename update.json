@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "1.22",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.22.apk.b64",
-  "sha256": "dab643f31fc8a9cfa17f78284ea67399f23695f7c095c0459f13c8d85b837587",
-  "notes": "Sonda visual de ventanas con conteo y error si lo hay."
+  "versionCode": 123,
+  "versionName": "1.23",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.23.apk.b64",
+  "sha256": "23a009e3b42161d4d21480a4d440dbe99ae2ac9ccd9919b08c30211b4143583d",
+  "notes": "Mascara fina inferior mas alta para cazar el toque de conversacion; pastilla normal."
 }
