@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "1.23",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.23.apk.b64",
-  "sha256": "23a009e3b42161d4d21480a4d440dbe99ae2ac9ccd9919b08c30211b4143583d",
-  "notes": "Mascara fina inferior mas alta para cazar el toque de conversacion; pastilla normal."
+  "versionCode": 124,
+  "versionName": "1.24",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.24.apk.b64",
+  "sha256": "46f1fd1425ae3e86cd3f542f1998387bf4233fd87040be8df9c8dfd5eec5e2b9",
+  "notes": "Comentarios: pantalla entera amarilla al desplegar; roja al colapsar arrastrando la barra o tocando la miniatura."
 }
