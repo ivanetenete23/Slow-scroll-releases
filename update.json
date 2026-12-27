@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "1.17",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.17.apk.b64",
-  "sha256": "14b2549eece52c3b30fa5d1999241f5615226f22f0adafffa8f278558db4d25b",
-  "notes": "Comentarios: scroll pesado con suelo 35% y dedo sintetico en la x real, no en el carril izquierdo."
+  "versionCode": 118,
+  "versionName": "1.18",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.18.apk.b64",
+  "sha256": "6218318334a7cf09fc89427c15beec8ea1fb3b3594d975bc5b259166090e4798",
+  "notes": "Comentarios detectados por barra inferior o icono; pastilla roja/amarilla COM; zona del panel con scroll pesado amarillo."
 }
