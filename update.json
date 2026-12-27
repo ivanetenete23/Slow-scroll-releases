@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "1.26",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.26.apk.b64",
-  "sha256": "6a8cb2b79e68344a68fa00bbe6736cfc9c3a543bed9b79a9a2a8baeec03732e3",
-  "notes": "Pulsacion larga levanta la mascara al reproducirse para colapsar comentarios; cierre por miniatura mas tolerante."
+  "versionCode": 127,
+  "versionName": "1.27",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.27.apk.b64",
+  "sha256": "9a244388c6c76e6cbf929e007454a6bd507f21f532ee9408c01cef0ec84ab2d7",
+  "notes": "Pulsacion larga mas rapida: disparo 250ms y reproduccion 350ms."
 }
