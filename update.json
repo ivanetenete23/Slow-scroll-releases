@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "1.28",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.28.apk.b64",
-  "sha256": "7fcbb57022fafa61dd64a01244e9df8ffe0d753c85b4d1f96f75bed992c33496",
-  "notes": "Boton retroceso con comentarios desplegados: colapsa y pastilla roja."
+  "versionCode": 129,
+  "versionName": "1.29",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.29.apk.b64",
+  "sha256": "be8403992dea2241423798207830983211483f04e065c4972c1810ef88be6385",
+  "notes": "Fuera lo del boton retroceso; cierre por arrastrar barra o tocar miniatura."
 }
