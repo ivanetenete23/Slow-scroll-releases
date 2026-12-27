@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.20",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.20.apk.b64",
-  "sha256": "726d2146a0533a1101eae168cb1c20d4efa66fd326ea3c0258a022ab27004740",
-  "notes": "Sonda de ventanas en el visor para detectar el panel de comentarios al plegar/desplegar. Fuera el COM."
+  "versionCode": 121,
+  "versionName": "1.21",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.21.apk.b64",
+  "sha256": "38a1356ade75a7150b0464e76f4918f5a6cff03c29f2eb3d661f36fc2a288d1a",
+  "notes": "Sonda visual de ventanas en la pastilla del visor."
 }
