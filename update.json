@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.12.apk.b64",
-  "sha256": "e9f88eaaea178a3ca3b28e1e411109de947302f02e29b4fcb9333a8c53cd25a1",
-  "notes": "Vuelta a v1.10 mascara levantada: la sonda de reproducir el swipe bueno no pasaba de forma fiable."
+  "versionCode": 113,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.13.apk.b64",
+  "sha256": "04156b23382d7357807d38bb040481de35e7395d922c9460bffe82968551732b",
+  "notes": "Gestos horizontales espejados 1:1 en tiempo real: barra de video y carrusel de fotos siguen al dedo sin peso."
 }
