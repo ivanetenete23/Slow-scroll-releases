@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "1.05",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.05.apk.b64",
-  "sha256": "6fbc6278c36b03802c70411ee338e4a6f02c068c590bc3049253f2aaac018c69",
-  "notes": "Avisos de accesibilidad sin agrupar (notificationTimeout 0): la mascara baja al instante tras pasar una imagen."
+  "versionCode": 106,
+  "versionName": "1.06",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.06.apk.b64",
+  "sha256": "100835488ac798c60157b8492a43212d0c05a02218f8d3ba392534f02b44591d",
+  "notes": "Visor: la mascara vuelve a los 300 ms de pasar la imagen (una transicion), para que los swipes a lo loco mientras se mueve no cuenten."
 }
