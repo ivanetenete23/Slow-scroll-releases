@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "1.14",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.14.apk.b64",
-  "sha256": "afa6d6300b1049924b4b1e2ea19e12718a5b2d50137946057259322b548e0927",
-  "notes": "Sin espejo horizontal (iba peor). En el visor la franja inferior queda libre para que la barra del video funcione nativa."
+  "versionCode": 115,
+  "versionName": "1.15",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.15.apk.b64",
+  "sha256": "4b4b1031fdaa463b1f6a780ade8e3a97dc904579f7143855b10000735d91afa6",
+  "notes": "Sonda comentarios: registra clases de vista al cambiar contenido en Reddit."
 }
