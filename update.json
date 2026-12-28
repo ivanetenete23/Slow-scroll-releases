@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "1.32",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.32.apk.b64",
-  "sha256": "df0cc6ac826465adfa6745c1511dc3a7676f28b7e1908707dac565d07ccc3ee4",
-  "notes": "Revertidos tres estados y restauracion de v1.31; se mantiene solo el hueco de la barra de video tapado en comentarios."
+  "versionCode": 133,
+  "versionName": "1.33",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.33.apk.b64",
+  "sha256": "c73dd6bad1e0aeeaa21a84c559bcc96fdf04f503ae9ed9c08c56a9484a0338b3",
+  "notes": "Mascaras recortadas por encima de la barra de navegacion: retroceso/inicio/recientes ya no ponen la pastilla amarilla."
 }
