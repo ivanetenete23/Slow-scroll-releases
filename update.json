@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "1.50",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.50.apk.b64",
-  "sha256": "f63fcfa02f09a4ca66038527167d672bf4532fdde048c30ccc783512e8f997e3",
-  "notes": "Al salir de Reddit y volver, la pastilla queda como estaba. Botones del sistema no abren comentarios."
+  "versionCode": 151,
+  "versionName": "1.51",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.51.apk.b64",
+  "sha256": "ab73b6e60e31116c27c9a6c0bb35af624ffeddcaefea8fb9ea29683e17f5f5b6",
+  "notes": "Mascaras recortadas sobre la barra de navegacion; barra de comentarios no pasa a roja."
 }
