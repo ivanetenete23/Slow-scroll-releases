@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "1.31",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.31.apk.b64",
-  "sha256": "6ec1746cad0364628b67c00b960738111aecfe02c9e3874c942b3bb7dab5743e",
-  "notes": "Tres estados en publicacion (visor/comentarios/ampliados), restauracion al volver de otra app y hueco de barra de video tapado en comentarios."
+  "versionCode": 132,
+  "versionName": "1.32",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.32.apk.b64",
+  "sha256": "df0cc6ac826465adfa6745c1511dc3a7676f28b7e1908707dac565d07ccc3ee4",
+  "notes": "Revertidos tres estados y restauracion de v1.31; se mantiene solo el hueco de la barra de video tapado en comentarios."
 }
