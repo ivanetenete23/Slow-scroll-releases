@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "1.53",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.53.apk.b64",
-  "sha256": "6d8b172475c53db3dcd881bf144e136b59ce5323a0a46bc6c3f37424bf7678de",
-  "notes": "Mascara fina sobre retroceso calibrado; diagnosticos agrupados por minuto."
+  "versionCode": 155,
+  "versionName": "1.55",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.55.apk.b64",
+  "sha256": "deadf9f57df8e6a4cd658dd0e215fc5a0fa546705228d504acdc86b3d7ae038f",
+  "notes": "Calibracion: vibracion y aviso al guardar cada dato."
 }
