@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "1.49",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.49.apk.b64",
-  "sha256": "77d11c043e903fc61839a1f4d951e7ade793f73bb0b583db24c32476456dbab7",
-  "notes": "Calibracion paso 4: boton de retroceso; cerrar comentarios con retroceso pasa a roja."
+  "versionCode": 150,
+  "versionName": "1.50",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.50.apk.b64",
+  "sha256": "f63fcfa02f09a4ca66038527167d672bf4532fdde048c30ccc783512e8f997e3",
+  "notes": "Al salir de Reddit y volver, la pastilla queda como estaba. Botones del sistema no abren comentarios."
 }
