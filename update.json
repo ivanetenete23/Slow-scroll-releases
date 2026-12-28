@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "1.35",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.35.apk.b64",
-  "sha256": "76e0c7d1780896728bf0082336922078a4f0f0efe626679b4701c2ef674acd42",
-  "notes": "Boton de grabacion encima de la pastilla: graba pantalla con toques y al parar sube el video solo a Blackie."
+  "versionCode": 136,
+  "versionName": "1.36",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.36.apk.b64",
+  "sha256": "3d7cb323e2c5ce85c29aa35fe82e9f44cd43cf3fc2468ec81239cfc7b72c3609",
+  "notes": "Zona del bocadillo de comentarios corregida segun video; al grabar vuelves a Reddit; permiso de notificaciones."
 }
