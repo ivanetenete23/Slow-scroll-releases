@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "1.33",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.33.apk.b64",
-  "sha256": "c73dd6bad1e0aeeaa21a84c559bcc96fdf04f503ae9ed9c08c56a9484a0338b3",
-  "notes": "Mascaras recortadas por encima de la barra de navegacion: retroceso/inicio/recientes ya no ponen la pastilla amarilla."
+  "versionCode": 134,
+  "versionName": "1.34",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.34.apk.b64",
+  "sha256": "f2e1f51c10bbb12f068daa282f05f7db1b2081f61642316f7056fd494d5e727c",
+  "notes": "Revertido el recorte de mascaras de v1.33; comportamiento de v1.32."
 }
