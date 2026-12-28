@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "1.39",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.39.apk.b64",
-  "sha256": "e73a5df136b33ed6162ad1c8d250f1ff5c133122c3b7eb56de45cff2440c1d53",
-  "notes": "Registro de gestos en el visor para diagnosticar comentarios expandidos."
+  "versionCode": 140,
+  "versionName": "1.40",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.40.apk.b64",
+  "sha256": "1016016c2eda80f4587f00cf2f5f9204781f72101cc589114b589189649ebc9e",
+  "notes": "Calibracion de Reddit: bocadillo y barra aprendidos en cada telefono."
 }
