@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "1.43",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.43.apk.b64",
-  "sha256": "f54105456bf5bfd1eed927b1ca7d6006dea1343eb9b3a952a2f5f0bb376f11eb",
-  "notes": "Calibracion sin peso ni bloqueos; pastilla siempre visible."
+  "versionCode": 144,
+  "versionName": "1.44",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.44.apk.b64",
+  "sha256": "30ebdc5a4c47af52f92132b1d0b86d9ca7798e84938999eae87a82cd28bf1342",
+  "notes": "Calibracion abre Reddit desde el feed principal."
 }
