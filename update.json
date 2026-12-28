@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "1.41",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.41.apk.b64",
-  "sha256": "3ad4b5568ccec0c1914349d286babe18074b5fca615cc8c6a8574375d4c09ca3",
-  "notes": "Arreglo: el boton Calibrar Reddit ahora abre Reddit."
+  "versionCode": 142,
+  "versionName": "1.42",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.42.apk.b64",
+  "sha256": "cd4d194c9738bb08c2e957fabdf8f189ede11d9135692eb444b90bcf3f343b1b",
+  "notes": "Calibracion: mascara bajada durante el asistente para ver los toques."
 }
