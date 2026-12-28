@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "1.46",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.46.apk.b64",
-  "sha256": "f303145f52db90a9f553f52f1d1e3ad55bdfb112c4b2e442ec184ebce7b2a67b",
-  "notes": "Calibracion paso 2 y comentarios expandidos restaurados."
+  "versionCode": 147,
+  "versionName": "1.47",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.47.apk.b64",
+  "sha256": "c152ef7c3d9ed17ef857aa0c6d91eefa4c0bf78da2c7f440eeee30eb19576ada",
+  "notes": "Calibracion paso 3 especificado: ocultar comentarios del todo."
 }
