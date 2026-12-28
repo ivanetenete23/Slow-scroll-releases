@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "1.51",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.51.apk.b64",
-  "sha256": "ab73b6e60e31116c27c9a6c0bb35af624ffeddcaefea8fb9ea29683e17f5f5b6",
-  "notes": "Mascaras recortadas sobre la barra de navegacion; barra de comentarios no pasa a roja."
+  "versionCode": 153,
+  "versionName": "1.53",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.53.apk.b64",
+  "sha256": "6d8b172475c53db3dcd881bf144e136b59ce5323a0a46bc6c3f37424bf7678de",
+  "notes": "Mascara fina sobre retroceso calibrado; diagnosticos agrupados por minuto."
 }
