@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "1.40",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.40.apk.b64",
-  "sha256": "1016016c2eda80f4587f00cf2f5f9204781f72101cc589114b589189649ebc9e",
-  "notes": "Calibracion de Reddit: bocadillo y barra aprendidos en cada telefono."
+  "versionCode": 141,
+  "versionName": "1.41",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.41.apk.b64",
+  "sha256": "3ad4b5568ccec0c1914349d286babe18074b5fca615cc8c6a8574375d4c09ca3",
+  "notes": "Arreglo: el boton Calibrar Reddit ahora abre Reddit."
 }
