@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "1.36",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.36.apk.b64",
-  "sha256": "3d7cb323e2c5ce85c29aa35fe82e9f44cd43cf3fc2468ec81239cfc7b72c3609",
-  "notes": "Zona del bocadillo de comentarios corregida segun video; al grabar vuelves a Reddit; permiso de notificaciones."
+  "versionCode": 137,
+  "versionName": "1.37",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.37.apk.b64",
+  "sha256": "bc943dc160ed31eaeebaf050b602922297b1fb3e3a9aa65cfdb13f711b41596e",
+  "notes": "Comentarios expandidos: subir por ellos ya no pasa a roja. Sin boton de grabacion."
 }
