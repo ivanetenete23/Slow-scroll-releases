@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "1.55",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.55.apk.b64",
-  "sha256": "deadf9f57df8e6a4cd658dd0e215fc5a0fa546705228d504acdc86b3d7ae038f",
-  "notes": "Calibracion: vibracion y aviso al guardar cada dato."
+  "versionCode": 156,
+  "versionName": "1.56",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.56.apk.b64",
+  "sha256": "60550a84747028f848bd9b0fb9028cfdca913a91a0ed1eafcf810b27705066ca",
+  "notes": "Durante la calibracion, pastilla siempre amarilla."
 }
