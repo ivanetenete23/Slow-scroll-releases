@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "1.38",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.38.apk.b64",
-  "sha256": "43e665902b216dc989b08bcf40c80bbacbf5391453e01c05d6b4f1d28839ba75",
-  "notes": "Expansion de comentarios detectada con arrastres cortos; zona de cierre estrechada a la barra real."
+  "versionCode": 139,
+  "versionName": "1.39",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.39.apk.b64",
+  "sha256": "e73a5df136b33ed6162ad1c8d250f1ff5c133122c3b7eb56de45cff2440c1d53",
+  "notes": "Registro de gestos en el visor para diagnosticar comentarios expandidos."
 }
