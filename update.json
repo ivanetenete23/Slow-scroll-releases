@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "1.56",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.56.apk.b64",
-  "sha256": "60550a84747028f848bd9b0fb9028cfdca913a91a0ed1eafcf810b27705066ca",
-  "notes": "Durante la calibracion, pastilla siempre amarilla."
+  "versionCode": 157,
+  "versionName": "1.57",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.57.apk.b64",
+  "sha256": "47cfb1d74e6e168b98721b5539fa0c3c70c42a013f11ff907e968fd9c07a1a03",
+  "notes": "Calibracion paso 4: franja completa para capturar retroceso."
 }
