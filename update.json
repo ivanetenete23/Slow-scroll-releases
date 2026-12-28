@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "1.42",
-  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.42.apk.b64",
-  "sha256": "cd4d194c9738bb08c2e957fabdf8f189ede11d9135692eb444b90bcf3f343b1b",
-  "notes": "Calibracion: mascara bajada durante el asistente para ver los toques."
+  "versionCode": 143,
+  "versionName": "1.43",
+  "apkUrl": "https://raw.githubusercontent.com/ivanetenete23/Slow-scroll-releases/main/slow-scroll-v1.43.apk.b64",
+  "sha256": "f54105456bf5bfd1eed927b1ca7d6006dea1343eb9b3a952a2f5f0bb376f11eb",
+  "notes": "Calibracion sin peso ni bloqueos; pastilla siempre visible."
 }
